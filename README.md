@@ -1,16 +1,26 @@
-## Hi there 👋
+# 👋 Hi, I’m @ManasaPanda
 
-<!--
-**manasaku-panda/Manasaku-panda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+I'm a **Full-Stack Developer** building scalable and high-performance web applications using **Angular, Node.js, and Python**. I enjoy transforming complex problems into efficient, user-friendly solutions.
 
-Here are some ideas to get you started:
+## 🔭 I’m Interested In
+- Software development & innovation projects  
+- Cloud technologies & DevOps practices  
+- Building full-stack applications from scratch  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 I’m Currently Learning
+- Advanced **AWS Cloud** and **DevOps** techniques  
+- Scalable backend architectures  
+- Modern frontend frameworks & best practices  
+
+## 💞️ I’m Looking to Collaborate With
+- Tech companies and startups  
+- Open-source projects related to web development and cloud  
+
+## 📫 How to Reach Me
+- **LinkedIn**: [Manasa Kumar Panda](https://www.linkedin.com/in/manasa-kumar-panda-a46b2a277)  
+- **Call / WhatsApp**: +91 6370283470  
+- **Email**: manasaku.panda@gmail.com  
+
+## ⚡ Fun Fact
+I love exploring new technologies and building applications that solve real-world problems.
